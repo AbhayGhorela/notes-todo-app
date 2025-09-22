@@ -1,0 +1,15 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base{
+    *{
+        padding: 0;
+        margin: 0;
+        box-sizing: border-box;
+    }
+
+    body{
+        background:linear-gradient( to left,#e0f2fe,#bae6fd,#e0f2fe);
+        @apply dark:bg-gradient-to-r from-gray-900 via-gray-800 to-gray-900;
+    }
+}
