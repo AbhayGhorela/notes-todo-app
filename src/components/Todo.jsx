@@ -50,7 +50,7 @@ const Todo = () => {
     <TodoProvider
       value={{ todos, addTodo, updateTodo, deleteTodo, completeToggle }}
     >
-      <div className=" max-w-full h-full my-10 mx-5  flex flex-col justify-center items-center">
+      <div className=" max-w-full h-full my-10 mx-2  flex flex-col justify-center items-center">
         <h1 className="text-shadow-gray-800 text-4xl font-bold p-5 dark:text-white">
           Todo-List
         </h1>
