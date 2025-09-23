@@ -1,9 +1,9 @@
-📝 Notes & Todo App
+# 📝 Notes & Todo App
 
 A React-based Notes & Todo App that helps you manage tasks and take quick notes efficiently.
 It comes with Dark Mode, React Context API for global state management, and Local Storage for data persistence.
 
-🚀 Live Demo: Your Vercel Link Here
+#### 🚀 Live Demo: [Click Here](https://notes-todo-app-psi.vercel.app/)
 
 📌 Features
 
@@ -63,25 +63,45 @@ Tailwind CSS (or CSS if you didn’t use Tailwind)
 📸 Screenshots
 
 🔹 Todo Page
-![Todo Page](https://github.com/your-username/notes-todo-app/assets/todo-page.png)
+![Todo Page](./src/assets/d1.png)
+
+![Todo Page](./src/assets/d2.png)
+
+<p align="center">
+    <img src="./src/assets/m1.png" alt="Todo Page" width="200px" />
+</p>
+
+<p align="center">
+    <img src="./src/assets/m2.png" alt="Todo Page" width="200px" />
+</p>
 
 🔹 Notes Page
-![Notes Page](https://github.com/your-username/notes-todo-app/assets/notes-page.png)
+![Notes Page](./src/assets/d3.png)
+
+![Notes Page](./src/assets/d4.png)
+
+<p align="center">
+    <img src="./src/assets/m3.png" alt="Notes Page" width="200px" />
+</p>
+
+<p align="center">
+    <img src="./src/assets/m4.png" alt="Notes Page" width="200px" />
+</p>
 
 🚀 Getting Started
 
 Clone the repo and run locally:
 
-# Clone the repo
-git clone https://github.com/your-username/notes-todo-app.git
+## Clone the repo
+git clone https://github.com/AbhayGhorela/notes-todo-app.git
 
-# Go into the project folder
+## Go into the project folder
 cd notes-todo-app
 
-# Install dependencies
+## Install dependencies
 npm install
 
-# Run the app
+## Run the app
 npm run dev
 
 👨‍💻 Author
