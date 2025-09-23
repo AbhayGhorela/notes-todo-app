@@ -31,7 +31,7 @@ const TodoItems = ({todo}) => {
 
         <input
           type="text"
-          className={`w-full lg:mx-2 border border-none rounded-md py-2 px-3 focus:outline-none focus:ring-2 focus:ring-emerald-300 ${todo.completed ? 'line-through text-gray-400' : ''} ${isEditing ?'border-2 border-emerald-300 outline-2 outline-emerald-300 bg-gray-600':''}`}
+          className={`w-full lg:mx-2 border-none rounded-md py-2 px-3 outline-none ${todo.completed ? 'line-through text-gray-400' : ''} ${isEditing ?'border-2 border-emerald-300 outline-2 outline-emerald-300 bg-gray-600 focus:outline-none focus:ring-2 focus:ring-emerald-300':''}`}
           value={todoTitle}
           onChange={(e)=>setTodoTitle(e.target.value)}
           readOnly={!isEditing}
